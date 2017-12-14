@@ -4,7 +4,7 @@ A class which represents the response from the Team Fortress 2 GetPlayerItems ap
 ## status
 A status returned by the API, `1` for successful, `15` for private...
 ## items
-An `array` of [Items](https://github.com/Nicklason/node-tf2-items/wiki/Item).
+An `array` of [Items](https://github.com/Nicklason/node-tf2-items/wiki/CItem).
 
 # Methods
 ## fetch(apiKey, callback)
@@ -13,7 +13,7 @@ An `array` of [Items](https://github.com/Nicklason/node-tf2-items/wiki/Item).
   * err - If an error occurred, this is an `Error` object, otherwise `null`.
   * success - `true` if the request was successful.
 
-Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-tf2-items/wiki/Schema/properties), not needed if you used TF2Items#getSchema.
+Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-tf2-items/wiki/CSchema/properties), not needed if you used TF2Items#getSchema.
 
 ## isPrivate()
 Returns `true` if inventory is private.
