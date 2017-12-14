@@ -30,7 +30,7 @@ Gets an instance of [Schema](https://github.com/Nicklason/node-tf2-items/wiki/Sc
 * callback
   * err - If an error occurred, this is an `Error` object, otherwise `null`.
 
-Returns an instance of [Schema](https://github.com/Nicklason/node-tf2-items/wiki/Schema).
+Returns an instance of [Inventory](https://github.com/Nicklason/node-tf2-items/wiki/Inventory).
 
 # Events
 ## ready
