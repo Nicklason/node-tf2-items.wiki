@@ -13,7 +13,7 @@ An `array` of [Items](https://github.com/Nicklason/node-tf2-items/wiki/CItem).
   * err - If an error occurred, this is an `Error` object, otherwise `null`.
   * success - `true` if the request was successful.
 
-Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-tf2-items/wiki/CSchema/properties), not needed if you used TF2Items#getSchema.
+Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-tf2-items/wiki/CSchema/properties), not needed if you used `TF2Items#getSchema`.
 
 ## isPrivate()
 Returns `true` if inventory is private.
