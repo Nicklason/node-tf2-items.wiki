@@ -11,3 +11,30 @@ An `array` of schema items, see the [example](https://github.com/Nicklason/node-
 A list of effects.
 ## attributes
 A list of attributes.
+
+# Methods
+## fetch(apiKey [, language], callback)
+* apiKey - Your Steam Developers api key.
+* language - Optional. Language to request the schema in.
+* callback
+  * err - If an error occurred, this is an `Error` object, otherwise `null`.
+  * success - `true` if the request was successful.
+
+Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-tf2-items/wiki/Schema/properties), not needed if you used TF2Items#getSchema.
+
+## getItem(defindex)
+Returns an item from the items `array` that matches the defindex, otherwise `null`.
+
+## getQuality(name / id)
+Returns either the quality id or the name. Can take both a string (name) or an `integer` (id) and returns the opposite, otherwise `null`.
+
+## getEffectWithId(id)
+Used to find a effect object that contains the id.
+
+Example:
+`{
+	"system": "unusual_orbit_nutsnbolts",
+	"id": 31,
+	"attach_to_rootbone": true,
+	"name": "Nuts n' Bolts"
+}`
