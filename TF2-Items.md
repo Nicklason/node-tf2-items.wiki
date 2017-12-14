@@ -32,4 +32,4 @@ Returns an instance of [Schema](https://github.com/Nicklason/node-tf2-items/wiki
 # Events
 ## ready
 Emitted after calling [init](https://github.com/Nicklason/node-tf2-items/wiki/TF2-Items#initcallback) and not getting any errors. Once this is called, you are ready to use the module.
-Check the [property](https://github.com/Nicklason/node-tf2-items/wiki/TF2-Items/#ready) for more information.
+See this [example](https://github.com/Nicklason/node-tf2-items/blob/master/examples/init.js) for more information.
