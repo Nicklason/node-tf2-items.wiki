@@ -1,4 +1,4 @@
-A class which represents the Team Fortress 2 items. As seen in [here](https://github.com/Nicklason/node-tf2-items/wiki/Inventory#items).
+A class which represents the Team Fortress 2 items. As seen in [here](https://github.com/Nicklason/node-tf2-items/wiki/CInventory#items).
 
 # Properties
 ## id
@@ -10,7 +10,7 @@ Id of which item it is related to in the schema.
 ## level
 Level of the item.
 ## quality
-Quality of the item, can be seen here: [Schema](https://github.com/Nicklason/node-tf2-items/wiki/Schema#qualities)
+Quality of the item, can be seen here: [Schema](https://github.com/Nicklason/node-tf2-items/wiki/CSchema#qualities)
 ## quantity
 Amount of items in the stack, 1 for most items. Can for example be more for Dueling Mini-Game's.
 ## origin
