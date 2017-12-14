@@ -2,6 +2,9 @@
 ## ready
 Use this to check weather or not the module has been successfully initialized. `true` if it is, otherwise `false`.
 
+## schema
+An instance of [Schema](https://github.com/Nicklason/node-tf2-items/wiki/Schema), only available after a successful initialization.
+
 # Methods
 ## Constructor([options])
 * options - Optional. All options can be set manually after initializing.
