@@ -7,6 +7,8 @@ A status returned by the API, `1` for successful.
 An object of qualities, paired by the name and id (`name`:`id`)
 ## items
 An `array` of schema items, see the [example](https://github.com/Nicklason/node-tf2-items/blob/master/examples/schema-api-sample.json) for what they look like.
+## origins
+A list of origin names and ids.
 ## Effects
 A list of effects.
 ## attributes
