@@ -1,4 +1,4 @@
-A class which represents the Team Fortress 2 item schema in a manageable way. Returned by calling TF2Items#getSchema
+A class which represents the Team Fortress 2 item schema in a manageable way. Returned by calling `TF2Items#getSchema`.
 
 # Properties
 ## status
