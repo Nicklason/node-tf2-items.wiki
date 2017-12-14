@@ -2,7 +2,7 @@ A class which represents the Team Fortress 2 item schema in a manageable way. Re
 
 # Properties
 ## status
-A status returned by the API, `1` for successful, `15` for private...
+A status returned by the API, `1` for successful.
 ## qualities
 An object of qualities, paired by the name and id (`name`:`id`)
 ## items
