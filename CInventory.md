@@ -18,9 +18,6 @@ Fetches the Schema and sets the [properties](https://github.com/Nicklason/node-t
 ## isPrivate()
 Returns `true` if inventory is private.
 
-## getItemDisplayName(item)
-Returns a name that identifies the item, for example: 'Non-Tradeable Competitive Matchmaking Beta Invite', 'Strange Carbonado Botkiller Stickybomb Launcher Mk.I' and 'Mann Co. Supply Crate Key'.
-
 ## getSummary()
 Returns an object of display names paired with the amount of times they are seen in the inventory: `'Unleash the Beast Cosmetic Case': 11, 'Strange War Pig': 1, 'B\'aaarrgh-n-Bicorne': 1, 'Strange Killstreak AWPer Hand': 1, 'Mann Co. Supply Crate Key': 13, 'Limited Late Summer Crate': 7, 'End of the Line Community Crate': 18, 'Fall 2013 Acorns Crate': 2 }`
 
