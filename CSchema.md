@@ -40,3 +40,8 @@ Example:
 	"attach_to_rootbone": true,
 	"name": "Nuts n' Bolts"
 }`
+
+## getDisplayName(item)
+Returns a name that identifies the item, for example: `'Non-Tradeable Competitive Matchmaking Beta Invite'`, `'Strange Carbonado Botkiller Stickybomb Launcher Mk.I'` and `'Mann Co. Supply Crate Key'`.
+
+The item can look like this: `{ defindex: 5021, quality: 6, craftable: true, killstreak: 0, australium: true, effect: 32 }`. It needs all the properties as shown, only needs the effect if it is a unusual item (quality is 5). Be sure to use proper values, as this function does not validate the item `object`/`class`.
