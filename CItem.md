@@ -20,7 +20,13 @@ A `boolean` indicating weather or not the item is tradeable.
 ## craftable
 A `boolean` indicating weather or not the item is craftable.
 ## attributes
-An `object` of attributes, can be used to tell if an item is killstreak, australium, get the unusual effect and also give fabricator kit values.
+An `object` of attributes, can be used to tell if an item is killstreak, australium, get the unusual effect id and also give fabricator kit values.
+## killstreak
+An `integer` indicating the killstreak tier, `0` if not killstreak.
+## australium
+A `boolean` indicating if the item is australium or not.
+## effect
+Same value as from attributes, but only if it has this attribute.
 
 # Methods
 ## isKillstreak()
