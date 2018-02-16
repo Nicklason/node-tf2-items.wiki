@@ -41,6 +41,9 @@ Example:
 	"name": "Nuts n' Bolts"
 }`
 
+## getEffectId(effect_name)
+Used to get the id of an effect if you have the id. Will return null if no match was found.
+
 ## getDisplayName(item)
 Returns a name that identifies the item, for example: `'Non-Tradeable Competitive Matchmaking Beta Invite'`, `'Strange Carbonado Botkiller Stickybomb Launcher Mk.I'` and `'Mann Co. Supply Crate Key'`.
 
