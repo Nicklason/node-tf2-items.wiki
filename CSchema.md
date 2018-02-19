@@ -45,6 +45,6 @@ Example:
 Used to get the id of an effect if you have the id. Will return null if no match was found.
 
 ## getDisplayName(item)
-Returns a name that identifies the item, for example: `'Non-Tradeable Competitive Matchmaking Beta Invite'`, `'Strange Carbonado Botkiller Stickybomb Launcher Mk.I'` and `'Mann Co. Supply Crate Key'`.
+Returns a name that identifies the item, for example: `'Non-Tradeable Competitive Matchmaking Beta Invite'`, `'Strange Carbonado Botkiller Stickybomb Launcher Mk.I'` and `'Mann Co. Supply Crate Key'`. It does not work with skins or warpaints (it uses the schema name of the item, and it does not contain the skin).
 
 The item can look like this: `{ defindex: 5021, quality: 6, craftable: true, killstreak: 0, australium: true, effect: 32 }`. It needs all the properties as shown, only needs the effect if it is a unusual item (quality is 5). Be sure to use proper values, as this function does not validate the item `object`/`class`.
