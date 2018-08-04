@@ -27,7 +27,7 @@ Returns an instance of [Inventory](https://github.com/Nicklason/node-tf2-items/w
 
 # Events
 ## ready
-Emitted after calling [init](https://github.com/Nicklason/node-tf2-items/wiki/TF2-Items#initcallback) and not getting any errors. Once this is called, you are ready to use the module.
+Emitted after calling [init](https://github.com/Nicklason/node-tf2-items/wiki/TF2-Items#initcallback) and not getting any errors. Once this is emitted, you are ready to use the module.
 
 ## schema
 Emitted when the schema has been updated, the callback function contains the schema.
