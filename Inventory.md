@@ -22,3 +22,6 @@ Returns `true` if inventory is private.
 
 ## getOverview()
 Returns an object of display names paired with the assetids of items with a matching name: `{ 'Unleash the Beast Cosmetic Case': ['1234', '5678'], 'Strange War Pig': ['8765', '4321'] }`
+
+## findItem(assetid)
+Finds and returns an item that has the same assetid.
