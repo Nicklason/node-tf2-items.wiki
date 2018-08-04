@@ -1,6 +1,8 @@
 A class which represents the response from the Team Fortress 2 GetPlayerItems api. Returned by calling `TF2Items#getInventory`.
 
 # Properties
+The properties are the same as the ones returned by the API, it is the same structure.
+
 ## status
 A status returned by the API, `1` for successful, `8` for missing steamid, `15` for private...
 ## items
