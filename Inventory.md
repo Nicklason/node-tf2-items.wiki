@@ -4,7 +4,7 @@ A class which represents the response from the Team Fortress 2 GetPlayerItems ap
 ## status
 A status returned by the API, `1` for successful, `8` for missing steamid, `15` for private...
 ## items
-An `array` of [Items](https://github.com/Nicklason/node-tf2-items/wiki/CItem).
+An `array` of items returned by the API.
 
 # Methods
 ## fetch(apiKey, callback)
